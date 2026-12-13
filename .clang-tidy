@@ -1,0 +1,10 @@
+Checks: >
+  modernize-*,
+  readability-*,
+  bugprone-*,
+  performance-*,
+  -modernize-use-trailing-return-type,
+  -readability-identifier-length,
+  -bugprone-exception-escape
+WarningsAsErrors: "*"
+HeaderFilterRegex: "^.*/src/.*"

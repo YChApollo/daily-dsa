@@ -1,12 +1,12 @@
 #include <iostream>
 
-#include "atcoder/abc_487.hpp"
+#include "ntubimdbirc_domjudge/java_exercise_2.hpp"
 
 int main() {
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
 
-    atcoder::abc_487::B::solve();
+    ntubimdbirc_domjudge::java_exercise_2::C::solve();
 
     return 0;
 }
